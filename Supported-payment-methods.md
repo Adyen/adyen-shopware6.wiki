@@ -79,7 +79,6 @@ You can request payment methods to be added to your merchant account in your [te
 | Klarna - Pay later         | AT, CH, DE, DK, FI, GB, NL, NO, SE, US | ✅       |
 | Klarna - Pay over time     | AT, AU, CH, DE, DK, FI, GB, NO, SE, US | ✅       |
 | PayBright                 | CA                               | ✅               |
-| RatePay                   | AT, CH, DE, NL                   | ✅               |
 
 ## Prepaid and gift cards
 
